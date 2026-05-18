@@ -1,0 +1,64 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__claude_ai_Atlassian__getAccessibleAtlassianResources",
+      "mcp__claude_ai_Atlassian__atlassianUserInfo",
+      "mcp__claude_ai_Atlassian__searchJiraIssuesUsingJql",
+      "mcp__claude_ai_Atlassian__getJiraIssue",
+      "mcp__claude_ai_Atlassian__getVisibleJiraProjects",
+      "mcp__claude_ai_Atlassian__getJiraProjectIssueTypesMetadata",
+      "mcp__claude_ai_Atlassian__getJiraIssueTypeMetaWithFields",
+      "mcp__claude_ai_Atlassian__getTransitionsForJiraIssue",
+      "mcp__claude_ai_Atlassian__getJiraIssueRemoteIssueLinks",
+      "mcp__claude_ai_Atlassian__search",
+      "mcp__claude_ai_Atlassian__fetch",
+
+      "mcp__claude_ai_Notion__notion-search",
+      "mcp__claude_ai_Notion__notion-fetch",
+      "mcp__claude_ai_Notion__notion-get-comments",
+      "mcp__claude_ai_Notion__notion-get-users",
+      "mcp__claude_ai_Notion__notion-get-teams",
+
+      "mcp__claude_ai_Microsoft_365__outlook_calendar_search",
+      "mcp__claude_ai_Microsoft_365__outlook_email_search",
+      "mcp__claude_ai_Microsoft_365__chat_message_search",
+      "mcp__claude_ai_Microsoft_365__find_meeting_availability",
+      "mcp__claude_ai_Microsoft_365__read_resource",
+
+      "mcp__claude_ai_GitHub__get_me",
+      "mcp__claude_ai_GitHub__get_issue",
+      "mcp__claude_ai_GitHub__list_issues",
+      "mcp__claude_ai_GitHub__get_pull_request",
+      "mcp__claude_ai_GitHub__list_pull_requests",
+      "mcp__claude_ai_GitHub__get_pull_request_reviews",
+      "mcp__claude_ai_GitHub__get_pull_request_comments",
+      "mcp__claude_ai_GitHub__list_notifications",
+      "mcp__claude_ai_GitHub__get_notification_details",
+      "mcp__claude_ai_GitHub__search_issues",
+      "mcp__claude_ai_GitHub__search_repositories",
+      "mcp__claude_ai_GitHub__get_repository",
+      "mcp__claude_ai_GitHub__list_commits",
+      "mcp__claude_ai_GitHub__get_commit",
+
+      "mcp__github-mcp__get_me",
+      "mcp__github-mcp__list_pull_requests",
+      "mcp__github-mcp__get_pull_request",
+      "mcp__github-mcp__get_pull_request_reviews",
+      "mcp__github-mcp__get_pull_request_comments",
+      "mcp__github-mcp__search_issues",
+      "mcp__github-mcp__search_pull_requests",
+      "mcp__github-mcp__list_notifications",
+      "mcp__github-mcp__get_notification_details",
+
+      "Bash(node send-to-slack.js)",
+      "Bash(curl https://hooks.slack.com/*)",
+      "Bash(echo *)",
+
+      "Write(briefing.txt)", 
+      "Edit(briefing.txt)",
+
+      "Write(briefing.json)", 
+      "Edit(briefing.json)"
+    ]
+  }
+}
